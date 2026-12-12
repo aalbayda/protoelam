@@ -1,0 +1,12 @@
+run_id,model,effort,level,condition,seed,ratios_correct,all_correct,heldout_pct,memory_flag,systems_found,unsupported_systems,unchecked_systems,tool_calls,tokens,cost,wall_time,stop_reason,valid
+baseline_L1_real_s1,baseline-bruteforce,,1,real,1,2/2,1,100.0,,1,0,0,0,0,0,0,answered,1
+baseline_L1_rewritten_s1,baseline-bruteforce,,1,rewritten,1,2/2,1,100.0,0,1,0,0,0,0,0,0,answered,1
+baseline_L1_real_s2,baseline-bruteforce,,1,real,2,2/2,1,100.0,,1,0,0,0,0,0,0,answered,1
+baseline_L1_rewritten_s2,baseline-bruteforce,,1,rewritten,2,2/2,1,100.0,0,1,0,0,0,0,0,0,answered,1
+baseline_L1_real_s3,baseline-bruteforce,,1,real,3,2/2,1,100.0,,1,0,0,0,0,0,0,answered,1
+baseline_L1_rewritten_s3,baseline-bruteforce,,1,rewritten,3,2/2,1,100.0,0,1,0,0,0,0,0,0,answered,1
+20261212-114217_deepseek-v4.1-flash_L1_real_s1,deepseek/deepseek-v4.1-flash,max,1,real,1,2/2,1,100.0,,1,0,0,5,174491,0.01497,131.0,answered,1
+20261212-115516_deepseek-v4.1-flash_L1_rewritten_s1,deepseek/deepseek-v4.1-flash,max,1,rewritten,1,2/2,1,100.0,0,1,0,0,13,189541,0.01411,123.1,answered,1
+20261212-125001_deepseek-v4.1-flash_L2_real_s1,deepseek/deepseek-v4.1-flash,max,2,real,1,6/16,1,,,3,1,0,52,5668186,0.176064,941.3,answered,1
+20261212-144851_deepseek-v4.1-flash_L2_real_s2,deepseek/deepseek-v4.1-flash,max,2,real,2,10/16,1,,,6,0,1,80,13133314,0.190942,1100.6,answered,1
+20261212-201654_deepseek-v4.1-flash_L2_real_s3,deepseek/deepseek-v4.1-flash,max,2,real,3,2/16,0,,,6,1,2,66,7246197,0.11097,939.1,answered,1

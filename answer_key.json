@@ -1,0 +1,28 @@
+{
+  "note": "Values in N01 units. Level 1 uses 'real' and 'rewritten'; Level 2 is scored against 'systems'.",
+  "level1_signs": ["N01", "N14", "N34", "N45", "N48"],
+  "real": {"N01": 1, "N14": 10, "N34": 60},
+  "rewritten": {"N01": 1, "N14": 8, "N34": 48},
+  "systems": {
+    "S": {"N01": 1, "N14": 10, "N34": 60, "N48": 600, "N45": 3600},
+    "D": {"N01": 1, "N14": 10, "N23": 100, "N51": 1000, "N54": 10000},
+    "B": {"N01": 1, "N14": 10, "N34": 60, "N51": 120, "N54": 1200},
+    "C": {"N39C": "1/120", "N30D": "1/60", "N30C": "1/30", "N24": "1/10", "N39B": "1/5",
+          "N01": 1, "N14": 6, "N45": 60, "N34": 180, "N48": 1800}
+  },
+  "sources": {
+    "ratios": "Englund 2004, Fig. 5.4; Born et al. 2025 (arXiv 2502.00090), Figure 1. Both give the same chains.",
+    "S": "Englund 2004 p. 110 names the order N45 > N48 > N34 > N14 > N1; Born et al. read 1(N45) as 3600 in S.",
+    "D": "Englund 2004 pp. 110-113: N51 <- N23 <- N14 <- N1, N51 = 1,000, N23 = 100, N54 the unit above 1,000.",
+    "B": "Englund 2004 p. 113: N54 N51 N34 = 1,380; 4N51 4N14 = 520.",
+    "C": "Englund 2004 p. 115: N48 <- N34 <- N45 <- N14 <- N1 <- N39b <- N24, and 7N34 5N1 2N39b N24 = 6,327.5 N39b. Born et al.: 1(N45) = 60 in C.",
+    "C_small": "Englund 2004 p. 115 and notes 26, 30: N30c = 1/6 N39b; the system runs down to 1/12 and 1/24 of N39b.",
+    "inferred": "N30D (1/12 N39b) and N39C (1/24 N39b): Englund names N39c as lying below N24 and N30d as a small capacity sign, and the figures show the two smallest signs as a decorated dot and a hatched N39 shape. Their names are matched to those shapes and to the order in which the corpus writes them, not to a named value.",
+    "tablet_check": "prepare.py prints how many clean tablet totals confirm each value. None confirm N48, N45 in S, N51 in B, N54, N24, N30C, N30D or N39C: those rest on the literature alone."
+  },
+  "todo": [
+    "N08 (half of N01 in S): Englund marks the ratio as '2 resp. 10?' and the corpus has several N08 variants.",
+    "The sign above N48 in C (6 x N48): shown in both figures, sign name not identified.",
+    "Derived systems B#, C# and C\", and the area system A."
+  ]
+}

@@ -1,0 +1,7 @@
+data/
+work/
+results/*
+!results/results.csv
+__pycache__/
+.env
+explainer/
