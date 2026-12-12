@@ -2,6 +2,7 @@ data/
 work/
 results/*
 !results/results.csv
+!results/transcripts/
 __pycache__/
 .env
 explainer/

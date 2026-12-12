@@ -25,7 +25,7 @@ python3.11 run.py --level 2                     # Level 2: full corpus, real con
 at the end, so `results/results.csv` is always rebuilt from the transcripts plus the baseline.
 
 Each run writes `results/transcripts/<run_id>.jsonl` (header, memory probe, one line per model turn and per
-tool result, final line) and a readable `<run_id>.md`.
+tool result, final line) and a readable `<run_id>.md`. The transcripts of every scored run are committed.
 
 ## Checks before a paid run
 
